@@ -1,0 +1,17 @@
+# Java (Maven): fișiere generate la compilare
+target/
+
+# IntelliJ: setări de pe laptopul tău
+.idea/
+*.iml
+
+# React: librării descărcate și site-ul generat
+node_modules/
+dist/
+
+# Parole și chei
+secrets.properties
+.env
+
+# Muzică și poze încărcate în aplicație
+uploads/
