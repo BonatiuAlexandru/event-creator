@@ -14,6 +14,7 @@ erDiagram
 
     users {
         int id PK
+        string name
         string email UK
         string password_hash
     }
